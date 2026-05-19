@@ -220,11 +220,13 @@ async function enviarMensagem(message) {
 
 
 // SERVIDOR
-server.listen(3000, () => {
+const PORT =
+    process.env.PORT || 3000;
 
-    console.log('\nServidor rodando!');
+server.listen(PORT, () => {
+
     console.log(
-        'http://localhost:3000\n'
+        `Servidor rodando na porta ${PORT}`
     );
 
 });
