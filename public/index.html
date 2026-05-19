@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>O.S MANUTENÇÃO</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="topo">
+
+    <div class="logoArea">
+
+        <img
+            src="img/Cesari_logo.png"
+            class="logo"
+        >
+
+        <div class="grupoNome">
+            O.S MANUTENÇÃO
+        </div>
+
+    </div>
+
+            <button onclick="atualizarPagina()">
+                Atualizar
+            </button>
+
+        </div>
+
+        <div id="chat"></div>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+
+    <script src="app.js"></script>
+
+    <!-- MODAL IMAGEM -->
+
+<div id="modalImagem" class="modalImagem">
+
+    <span id="fecharModal">
+        ×
+    </span>
+
+    <img id="imagemExpandida">
+
+</div>
+
+</body>
+
+</html>
